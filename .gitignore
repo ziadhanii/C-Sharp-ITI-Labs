@@ -36,6 +36,11 @@ artifacts/
 project.assets.json
 *.csproj.BuildWithSkipAnalyzers
 *.csproj.FileListAbsolute.txt
+*.deps.json
+*.runtimeconfig.json
+*.runtimeconfig.dev.json
+ref/
+refint/
 
 # Test Results
 [Tt]est[Rr]esult*/
@@ -49,3 +54,46 @@ Desktop.ini
 # Rider
 .idea/
 *.sln.iml
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# Backup & Temporary files
+*.bak
+*.tmp
+*.temp
+*.log
+*.cache
+*.swp
+*~
+
+# Windows image file caches
+ehthumbs.db
+ehthumbs_vista.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin
+$RECYCLE.BIN/
+
+# Mac files
+.AppleDouble
+.LSOverride
+
+# TempPE folder (temporary files for embedded resources)
+TempPE/
+
+# MSTest test Results
+*.trx
+*.coverage
+
+# .NET Core
+*.Up2Date

@@ -1,4 +1,10 @@
 <Solution>
-  <Project Path="Day-01/Day-01.csproj" />
-  <Project Path="Day-02/Day-02.csproj" Id="728ab811-a23a-446e-a978-9afd84b5be7a" />
+  <Folder Name="/Day-01/">
+    <Project Path="Day-01/PointClassVsStruct/Day-01.csproj" />
+    <Project Path="Day-01/HelloWorld-WithGACLibrary/Lab1Task1ConsoleAppDotNETFramework.csproj" Id="c2d0a22b-6bbe-4bba-bb13-3c48da1c6c6f" />
+    <Project Path="Day-01/GACLibrary-Helper/MyLibraryClassLibraryDotNETFramework.csproj" Id="fa655484-6366-46a7-a340-cbf253d7559c" />
+  </Folder>
+  <Folder Name="/Day-02/">
+    <Project Path="Day-02/Day-02.csproj" Id="728ab811-a23a-446e-a978-9afd84b5be7a" />
+  </Folder>
 </Solution>
