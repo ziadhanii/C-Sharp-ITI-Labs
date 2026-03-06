@@ -7,5 +7,14 @@
   <Folder Name="/Day-02/">
     <Project Path="Day-02/Day-02.csproj" Id="728ab811-a23a-446e-a978-9afd84b5be7a" />
   </Folder>
-  <Project Path="Day-03/Day-03/Day-03.csproj" Id="9aec82e1-738f-48dc-903f-d901d450b90b" />
+  <Folder Name="/Day-03/">
+    <Project Path="Day-03/Day-03/Day-03.csproj" Id="9aec82e1-738f-48dc-903f-d901d450b90b" />
+  </Folder>
+  <Folder Name="/Day-04/">
+    <Project Path="Day-04/Employee-System/Employee-System.csproj" Id="18e50135-cdaf-44c5-84a4-d406ba55d02e" />
+  </Folder>
+  <Folder Name="/Day-06/">
+    <Project Path="Day-06/Employee-System/Employee-System.csproj" />
+    <Project Path="Day-06/League-System/League-System.csproj" Id="329ea71d-f9d3-4163-b334-ab8139b46e0e" />
+  </Folder>
 </Solution>
