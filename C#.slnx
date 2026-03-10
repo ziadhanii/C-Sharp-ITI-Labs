@@ -17,4 +17,8 @@
     <Project Path="Day-06/Employee-System/Employee-System.csproj" />
     <Project Path="Day-06/League-System/League-System.csproj" Id="329ea71d-f9d3-4163-b334-ab8139b46e0e" />
   </Folder>
+  <Folder Name="/Day-07/">
+    <Project Path="Day-07/Banking/Banking.csproj" Id="f90a985a-e4e1-464b-97cb-28ed894c5bc4" />
+    <Project Path="Day-07/Shapes/Shapes.csproj" Id="cc272d3b-6ca6-4a54-b087-583c0d1a1a68" />
+  </Folder>
 </Solution>
