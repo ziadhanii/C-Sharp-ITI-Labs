@@ -21,4 +21,14 @@
     <Project Path="Day-07/Banking/Banking.csproj" Id="f90a985a-e4e1-464b-97cb-28ed894c5bc4" />
     <Project Path="Day-07/Shapes/Shapes.csproj" Id="cc272d3b-6ca6-4a54-b087-583c0d1a1a68" />
   </Folder>
+  <Folder Name="/Day-08/">
+    <Project Path="Day-08 - Examination/Day-08/ExaminationSystem.csproj" Id="6d393a6d-f518-4c68-b039-49c032923524" />
+  </Folder>
+  <Folder Name="/Day-09/">
+    <Project Path="Day-09 - Delegate &amp; Events - 2 Part/Part-01/Part-01.csproj" Id="5532121c-53c7-4b01-b626-5cec24fbc124" />
+    <Project Path="Day-09 - Delegate &amp; Events - 2 Part/Part-02/Part-02.csproj" Id="08b83f70-d203-408b-b0cb-4c795a9f0c17" />
+  </Folder>
+  <Folder Name="/Final Day - WF/">
+    <Project Path="Final Day - WF/CoursesApp/CoursesApp.csproj" />
+  </Folder>
 </Solution>
